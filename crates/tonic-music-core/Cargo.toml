@@ -1,6 +1,6 @@
 [package]
 name = "tonic-music-core"
-version = "3.0.0"
+version = "3.0.1"
 edition = "2024"
 rust-version = "1.91"
 description = "Core music theory logic library"
